@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinarian Dashboard</title>
+    <link rel="stylesheet" href="vetStyle.css">
+    <link rel="stylesheet" href="Styles.css">
+    <link rel="stylesheet" href="vetServiceStyle.css">
+    <script src="vetScript.js"></script>
+</head>
+<body>
+
+
+    <header>
+        <ul class="menu">
+            <div class="logo"><img src="./images/2.png" style="width: 60px;" alt="Petpulse SL Logo"></div>
+
+            <div class="menuitems"><li class="menu"><a href="../Amaya/home.html">Home</a></li>
+                <li class="menu"><a href="../Azmil/aboutus.php">About Us</a></li>
+                <li class="menu"><a href="vetService.html">Veterinary</a></li>
+                <li class="menu"><a href="../Azmil/petservice.php">Pet Care</a></li>
+                <li class="menu"><a href="../Sandeepa/Contact Us/ContactUs.php">Contact Us</a></li>
+            </div>
+
+            <div class="account">
+                <a href="veterianProfile.html"><img src="./images/profile-logo.png" width="30px"></a>
+                <p>WELCOME<br>Veterinarian</p>
+                <input type="button" id="btn" value="Log out" onclick="window.location.href='../Amaya/home.html';">
+
+            </div>
+        </ul>
+    </header>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Dashboard</h2>
+        <ul>
+            <li><a href="Veterinarian.html">Dashboard</a></li>
+            <li><a href="veterianProfile.html">Profile</a></li>
+            <li><a href="index.php">Manage Appointment</a></li>
+            <li><a href="readAppointment.php">Show Appointments</a></li>
+            <li><a href="vetService.html">Veterinary Service</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Dashboard Content -->
+    <div class="dashboard-content">
+        <h1 class="dashboard-header">Veterinarian Dashboard</h1>
+
+        <div class="dashboard-grid">
+            <!-- My Profile Card -->
+            <div class="card card-profile">
+               
+                <div class="card-icon">
+                    <a href="veterianProfile.html">
+                    <img src="./images/Doctor.png"  alt="Custom Icon" width="40" height="40">
+                    </a>
+                </div>
+                <h2>My Profile</h2>
+                <p>Manage your profile</p>
+            </div>
+
+            <!-- Total Patients Card -->
+            <div class="card card-patient">
+                <div class="card-icon">
+                    <img src="./images/patient.png" alt="Custom Icon" width="40" height="40">
+                </div>
+                <h2>23</h2>
+                <p>Total Patients</p>
+            </div>
+
+            <!-- Total Appointments Card -->
+            <div class="card card-appointment">
+                <div class="card-icon">
+                    <img src="./images/appointment.png" alt="Custom Icon" width="40" height="40">
+                </div>
+                <h2>12</h2>
+                <p>Total Appointments</p>
+            </div>
+        </div>
+    </div>
+
+  
+     
+</body>
+</html>

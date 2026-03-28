@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Petpulse SL</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script type="text/javascript" src="js/myScript.js"></script>
+</head>
+<body>
+
+    <header>
+        <ul class="menu">
+            <li class="menu"><img src="images/pet-care-logo1.png" style="width: 45px; height: auto;" alt="Petpulse SL Logo"></li>
+            <li class="menu"><a href="home.html">Home</a></li>
+            <li class="menu"><a href="../Azmil/aboutus.php">About Us</a></li>
+            <li class="menu"><a href="../Manusha/vetService.html">Veterinary</a></li>
+            <li class="menu"><a href="../Azmil/petservice.php">Pet Care</a></li>
+            <li class="menu"><a href="../Sandeepa/Contact Us/ContactUs.php">Contact Us</a></li>
+            
+            <li class="menu" style="float: right;"><input type="button" value="Sign In" onclick="window.location.href='../chathurya/login.php';"></li>
+            <li class="menu" style="float: right;"><input type="button" value="Sign Up" onclick="window.location.href='../chathurya/form.php';"></li>
+        </ul>
+    </header>
+
+<!--Refereces:https://www.youtube.com/watch?v=XtFlpgaLbZ4-->
+<div class="carousel">
+    <div class="carousel-images">
+        <img src="images/pet-vet-img1.jpg" class="active" alt="pet-vet-img">
+        <img src="images/pet-grooming1.jpg" alt="pet-grooming">
+        <img src="images/pet-family.jpg" alt="family">
+    </div>
+    <button class="prev" onclick="prevSlide()">&#10094;</button>
+    <button class="next" onclick="nextSlide()">&#10095;</button>
+</div>
+
+<center>
+    <h1>YOUR PET'S DREAM TEAM!</h1>
+    <h3>"Connecting Pet Owners, Veterinarians, Caretakers, and Suppliers for Premier Pet Health"</h3>
+    <h2>Meet Our Team!</h2>
+</center>
+
+<table>
+    <tr>
+        <td><img src="images/Veterinarian.jpg" alt="Veterinarian"></td>
+        <td><img src="images/Groomer.jpg" alt="Groomer"></td>
+        <td><img src="images/Supplier.png" alt="Supplier"></td>
+        <td><img src="images/Admin.jpg" alt="Admin"></td>
+    </tr>
+    <tr>
+        <td>
+            <h2>Dr. Jane</h2>
+            <b>Position:</b> Head Veterinarian<br>
+            <b>Experience:</b> 10 years<br>
+            <b>About:</b> Dr. Jane is passionate about animal welfare and enjoys educating pet owners about preventive care. Specializing in canine surgery, she leads our veterinary team, ensuring every pet receives the best possible care.
+        </td>
+        <td>
+            <h2>Emily</h2>
+            <b>Position:</b> Head Pet Caretaker<br>
+            <b>Experience:</b> 6 years<br>
+            <b>About:</b> A lifelong animal lover, Emily is dedicated to creating a nurturing environment for pets. As the head caretaker, she ensures that every pet receives personalized attention and care during their stay.
+        </td>
+        <td>
+            <h2>Suresh</h2>
+            <b> Position:</b> Head Supplier Partner<br>
+            <b> Experience:</b> 7 years<br>
+            <b> About:</b> Suresh brings extensive experience in product sourcing and vendor relations. As head supplier, he ensures that our inventory is stocked with high-quality and safe products, focusing on sustainability.
+        </td>
+        <td>
+            <h2>Sarah</h2>
+            <b>Position:</b> Head Admin Manager<br>
+            <b>Experience:</b> 7 years<br>
+            <b>About:</b> Sarah ensures that the team operates smoothly and efficiently. As the head of administration, she coordinates communications and support, playing a key role in enhancing the overall client experience.
+        </td>
+    </tr>
+</table>
+
+<br>
+<br>
+
+<div class="quotes">
+    <div class="quote">
+        <img src="images/img4.jpg" alt="Pet 1">
+        <p>"Pets are not just animals; they are family!"</p>
+    </div>
+    <div class="quote">
+        <img src="images/img3.jpg" alt="Pet 2">
+        <p>"A house is not a home without a pet."</p>
+    </div>
+    <div class="quote">
+        <img src="images/img2.jpg" alt="Pet 3">
+        <p>"Love is a four-legged word."</p>
+    </div>
+    <div class="quote">
+        <img src="images/img1.jpg" alt="Pet 4">
+        <p>"Happiness is a warm puppy."</p>
+    </div>
+</div>
+
+<br>
+<table style="border: none;">
+    <tr>
+        <td style="padding: 15px; vertical-align: top;border: none; background-color: transparent;">
+            <img src="images/PetGroomer.jpg" alt="Groomer">
+        </td>
+        <td style="padding: 15px; vertical-align: top;border: none; background-color: transparent;">
+            <img src="images/PetVet.png" alt="Groomer">
+        </td>
+        <td style="padding: 15px; vertical-align: top;border: none; background-color: transparent;">
+            <img src="images/pet-care-logo1.png"><br>
+            <p style="font-weight: bold; color: #0D47A1; font-size: 25px; line-height: 1.5; margin-top: 10px;">
+                "Paws over to PetPlus SL-<br><i>where tails wag, and pets brag!"</i></p>
+        </td>
+    </tr>
+</table>
+
+<br>
+<table id="review-table" style="background-color: transparent;" border="none">
+    <tr>
+        <td id="review-image">
+            <img src="images/Appointment.jpg" alt="Appointment" style="width: 100%; max-width: 300px; height: auto;">
+        </td>
+        <td id="book-appointment">
+            <center><br><br><br><br><input type="button" value="Book an Appointment" onclick="window.location.href='../chathurya/form.php';"></center>
+        </td>
+    </tr>
+    <tr>
+        <td id="review-content">
+            <h1 id="review-header">Reviews</h1>
+            <h2 id="review-subheader">What People Say...</h2>
+            <p id="review-text1"><b>"A Game-Changer for Pet Owners!"</b><br>
+               
+                <br>As a pet owner, managing my furry friend's health and care has always been a bit overwhelming. 
+                But the Pet Care System has truly transformed the way I handle everything related to my pet.
+                The system is incredibly user-friendly, and I can easily book appointments with the vet, track my pet's health, 
+                and even order supplies all in one place!<br><i>-Sarah W., Happy Pet Parent</i></p>
+        </td>
+        <td id="review-text2">
+            <p><br><br><br><br><b>"The Ultimate Tool for Pet Care!"</b><br>
+                
+                <br> As a pet parent, I was always juggling between vet visits, grooming appointments, 
+                and keeping track of my pet's medical history. The Pet Care System has been an absolute lifesaver. 
+                It has simplified everything!<br><i>-Emily K., Satisfied Pet Owner</i></p>
+        </td>
+    </tr>
+</table>
+
+<hr style="color: #0D47A1; border: 4px solid #0D47A1;">
+<h2 id="join-us">Join Us & Ensure Your Pet's Health</h2>
+<br>
+<table id="contact-table">
+    <tr>
+        <td id="we-always">We are Always Here for You.</td>
+        <td id="contacbtn">
+            <input id="contact-button" type="button" value="Contact Us" onclick="window.location.href='../Sandeepa/Contact Us/ContactUs.php';">
+        </td>
+    </tr>
+</table>
+<hr style="color: #0D47A1; border: 4px solid #0D47A1;">
+
+<!--footer-->
+<footer id="footer">
+    <table id="footer-table">
+        <tr>
+            <td id="footer-logo">
+                <img src="./images/footer-logo.png" alt="Pet Care Logo" style="width: 150px;"><br>
+                <h4>All-in-One Pet Care Solution for Every Need</h4><br>
+                <div id="social-icons">
+                    <a href = "https://www.facebook.com/"><img src="images/fb-logo.jpg" alt="Facebook"></a>
+                    <a href = "https://www.instagram.com/"><img src="images/insta-logo.png" alt="Instagram"></a>
+                    <a href = "https://www.whatsapp.com/"><img src="images/whatsapp-logo.png" alt="Whatsapp"></a>
+                </div>
+            </td>
+
+            <td id="footer-services">
+                <h3>Services</h3>
+                <p>Veterinary</p>
+                <p>Pet Care</p>
+                <p>Pet Products</p>
+            </td>
+
+            <td id="footer-contact">
+                <h3>Contact Us</h3>
+                <p>Address<br>Colombo 7, Sri Lanka</p>
+                <p>Phone<br>012-907 3451<br>012-907 3465</p>
+            </td>
+
+            <td id="footer-menu">
+                <h3>Main Menu</h3>
+                <a href="../Azmil/aboutus.php">About Us</a><br>
+                <a href="../Manusha/vetService.html">Veterinary</a><br>
+                <a href="../Azmil/petservice.php">Pet Care</a><br>
+                <a href="../Sandeepa/Contact Us/ContactUs.php">Contact Us</a>
+            </td>
+        </tr>
+    </table>
+</footer>
+
+</body>
+</html>

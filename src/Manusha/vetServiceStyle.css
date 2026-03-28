@@ -1,0 +1,284 @@
+
+/* Styles for the menu */
+ul.menu {
+    list-style-type: none;
+    margin: auto;
+    padding: 0;
+    background-color: #0D47A1;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.menuitems{
+    display: flex;
+    flex-direction: row;
+}
+
+.menu .logo {
+    margin-right: auto; 
+}
+
+
+.menu .btn {
+    margin-left: auto; 
+}
+
+
+li.menu {
+    padding: 8px 15px;
+}
+
+
+li.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px 15px;
+    display: block;
+}
+
+
+.menu input[type="button"] {
+    display: flex;
+    margin-right: 10px;
+    background-color: #1976D2; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 10px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+li.menu a:hover {
+    background-color: #2196F3; 
+}
+
+li.menu input[type="button"]:hover {
+    background-color: #64B5F6; 
+}
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    background-color: #fff;
+    height: 100vh;
+}
+
+.hero-content {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.hero-content h4 {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.appointment-btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.appointment-btn:hover {
+    background-color: #0056b3;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Services Section */
+.services {
+    padding: 50px;
+    background-color: #f1f1f1;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.service-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.service-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    flex: 1;
+}
+
+.service-item h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.service-item p {
+    font-size: 1rem;
+}
+
+/* Veterinarian Section */
+.veterinarians {
+    padding: 50px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.veterinarians h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.vet-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.vet-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    flex: 1;
+}
+
+.vet-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.vet-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.vet-card p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.vet-card button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.vet-card button:hover {
+    background-color: #0056b3;
+}
+
+/*Footer Styles*/
+footer {
+    background-color: #1A237E;
+    padding: 20px 0;
+    color: #fff; 
+    margin-top: 20px;
+}
+
+footer table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+footer td {
+    padding: 15px;
+    vertical-align: top;
+    border: 1px solid #333; 
+    background-color: #2C3E50; 
+    cursor: default;
+}
+
+footer img {
+    border-radius: 8px;
+    margin: 4px; 
+}
+
+footer h3 {
+    color: #bbdefb; 
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+footer h4 {
+    color: #90caf9; 
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #cfd8dc; 
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+footer a {
+    text-decoration: none;
+    color: #bbdefb; 
+    line-height: 1.8;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #90caf9;
+}

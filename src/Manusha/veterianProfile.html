@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinarian Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('https://img.freepik.com/free-photo/cute-black-pug-dog-face-mask-looking-left-promo-banner-while-doctor-veterinarian-clinic-poi_1258-180890.jpg?w=1380&t=st=1728247261~exp=1728247861~hmac=65e8bc5c5eb507c5b17d009f28c9179f635f7f218183fd8a50127d355f78b340'); /* Add your background image path */
+            background-size: cover; 
+            background-position: center; 
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #fff; 
+        }
+
+        .profile-container {
+            width: 90%;
+            max-width: 900px;
+            max-height: 1200px;
+            background-color: rgba(255, 255, 255, 0.8); 
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            text-align: center;
+            position: relative; 
+        }
+
+        .profile-container img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #555;
+            margin: 5px 0;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+        }
+
+        .contact-info a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .dashboard-btn {
+            position: absolute; 
+            right: 20px; 
+            top: 20px; 
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .dashboard-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-container">
+        <img src="./images/doctorProfile.jpg" alt="Veterinarian Profile Picture"> 
+        <h2>Dr. Ramesh Mendis</h2>
+        <p>Veterinarian</p>
+        <p>Specialization: Small Animals</p>
+        <p>Experience: 06 years</p>
+
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p>Email: <a href="mailto:jane.doe@example.com">ramesh.mendis@petpulse.lk</a></p>
+            <p>Phone: <a href="tel:+123456789">0770314832</a></p>
+            <p>Location: 12A,colombo02</p>
+        </div>
+        
+        <!-- Button to go back to the dashboard -->
+        <a href="Veterinarian.html" class="dashboard-btn">Go to Dashboard</a> 
+    </div>
+</body>
+</html>

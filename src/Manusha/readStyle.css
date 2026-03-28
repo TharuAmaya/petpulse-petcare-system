@@ -1,0 +1,188 @@
+/* readStyle.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+    border-radius: 8px; 
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 28px; 
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 8px; 
+    overflow: hidden; 
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+th {
+    background-color: #28a745; 
+    color: #fff;
+    text-align: left;
+    font-weight: bold; 
+}
+
+td {
+    text-align: left;
+    color: #333;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9; 
+}
+
+tr:hover {
+    background-color: #f1f1f1; 
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #007bff; 
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px; 
+    transition: background-color 0.3s; 
+}
+
+.button:hover {
+    background-color: #0056b3; 
+}
+
+thead th {
+    background-color: #1882c4; 
+    padding: 12px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #c2d4dc; 
+}
+
+
+
+
+tbody td, thead th {
+    padding: 12px;
+    border-bottom: 1px solid #ddd; 
+}
+
+a {
+    color: #007BFF; 
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline; 
+}
+
+
+.action-links a {
+    display: inline-block;
+    padding: 6px 12px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    margin: 0 5px;
+    font-size: 14px;
+    transition: background-color 0.3s; 
+}
+
+
+.action-links a.edit {
+    background-color: #4CAF50; 
+}
+
+.action-links a.edit:hover {
+    background-color: #45a049;
+}
+
+
+.action-links a.delete {
+    background-color: #f44336; 
+}
+
+.action-links a.delete:hover {
+    background-color: #d32f2f;
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    h2 {
+        font-size: 24px; 
+    }
+
+    .button {
+        font-size: 14px; 
+        padding: 8px 16px; 
+    }
+
+    table, th, td {
+        padding: 10px; 
+    }
+
+    th, td {
+        font-size: 14px; 
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 20px; 
+    }
+
+    .button {
+        width: 100%; 
+    }
+
+    table {
+        font-size: 12px; 
+    }
+
+    th, td {
+        padding: 8px; 
+    }
+
+    .action-links a {
+        padding: 4px 8px; 
+    }
+}
+
+
+.success-message {
+    background-color: #28a745; 
+    color: white; 
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 5px;
+    text-align: center;
+}
